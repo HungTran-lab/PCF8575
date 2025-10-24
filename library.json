@@ -1,0 +1,11 @@
+{
+  "name": "PCF8575Lite",
+  "version": "0.1.0",
+  "description": "Tiny PCF8575 driver (16-bit) with Arduino-like API: pinMode, digitalRead, digitalWrite.",
+  "keywords": ["pcf8575", "io-expander", "i2c", "arduino"],
+  "authors": [{ "name": "Tran Song Hung" }],
+  "license": "MIT",
+  "frameworks": ["arduino"],
+  "platforms": ["espressif32", "espressif8266", "atmelavr"],
+  "headers": ["PCF8575Lite.h"]
+}
